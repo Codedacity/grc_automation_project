@@ -1,9 +1,9 @@
-# AegisOne: Automated GRC Risk Orchestrator 🛡️
+# GRC Automation Project: Automated GRC Risk Orchestrator 🛡️
 
-AegisOne is a Python-based GRC (Governance, Risk, and Compliance) pipeline designed to bridge the gap between technical security scans and executive risk reporting.
+GRC Automation Project is a Python-based GRC (Governance, Risk, and Compliance) pipeline designed to bridge the gap between technical security scans and executive risk reporting.
 
 ## 🚀 The Technical Problem
-Most Risk Registers are static spreadsheets. AegisOne treats **Risk as Code**, allowing organizational risk posture to update dynamically based on real-time control validation.
+Most Risk Registers are static spreadsheets. GRC Automation Project treats **Risk as Code**, allowing organizational risk posture to update dynamically based on real-time control validation.
 
 ## 🛠️ System Architecture
 1. **Telemetry Ingestion**: Consumes JSON scan results from technical controls (MFA, S3 Configs, Patch Mgmt).
