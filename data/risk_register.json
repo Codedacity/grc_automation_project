@@ -1,0 +1,132 @@
+[
+    {
+        "risk_id": "RSK-001",
+        "risk_name": "Unauthorized Access",
+        "category": "Access Control",
+        "impact": 5,
+        "likelihood": 2,
+        "residual_risk": 10,
+        "status": "\u2705 Stable",
+        "associated_control": "MFA_Check",
+        "control_status": "Compliant",
+        "last_updated": "2026-04-08"
+    },
+    {
+        "risk_id": "RSK-002",
+        "risk_name": "Insecure Infrastructure",
+        "category": "Cloud Security",
+        "impact": 4,
+        "likelihood": 2,
+        "residual_risk": 8,
+        "status": "\u2705 Stable",
+        "associated_control": "Public_S3_Check",
+        "control_status": "Compliant",
+        "last_updated": "2026-04-08"
+    },
+    {
+        "risk_id": "RSK-003",
+        "risk_name": "Phishing Attack",
+        "category": "Human Element",
+        "impact": 4,
+        "likelihood": 2,
+        "residual_risk": 8,
+        "status": "\u2705 Stable",
+        "associated_control": "Security_Training",
+        "control_status": "Compliant"
+    },
+    {
+        "risk_id": "RSK-004",
+        "risk_name": "Unpatched Servers",
+        "category": "Vulnerability Mgmt",
+        "impact": 5,
+        "likelihood": 2,
+        "residual_risk": 10,
+        "status": "\u2705 Stable",
+        "associated_control": "Patch_Mgmt",
+        "control_status": "Compliant"
+    },
+    {
+        "risk_id": "RSK-005",
+        "risk_name": "Insider Threat",
+        "category": "Access Control",
+        "impact": 4,
+        "likelihood": 2,
+        "residual_risk": 8,
+        "status": "\u2705 Stable",
+        "associated_control": "DLP_Tools",
+        "control_status": "Compliant"
+    },
+    {
+        "risk_id": "RSK-006",
+        "risk_name": "Data Loss (Backup Failure)",
+        "category": "Business Continuity",
+        "impact": 5,
+        "likelihood": 1,
+        "residual_risk": 5,
+        "status": "Stable",
+        "associated_control": "Backup_Verification"
+    },
+    {
+        "risk_id": "RSK-007",
+        "risk_name": "API Key Leakage",
+        "category": "DevSecOps",
+        "impact": 5,
+        "likelihood": 2,
+        "residual_risk": 10,
+        "status": "\u2705 Stable",
+        "associated_control": "Secret_Scanning",
+        "control_status": "Compliant"
+    },
+    {
+        "risk_id": "RSK-008",
+        "risk_name": "SQL Injection",
+        "category": "AppSec",
+        "impact": 4,
+        "likelihood": 2,
+        "residual_risk": 8,
+        "status": "Stable",
+        "associated_control": "WAF_Status"
+    },
+    {
+        "risk_id": "RSK-009",
+        "risk_name": "DDoS Attack",
+        "category": "Network Security",
+        "impact": 3,
+        "likelihood": 3,
+        "residual_risk": 9,
+        "status": "Stable",
+        "associated_control": "DDoS_Protection"
+    },
+    {
+        "risk_id": "RSK-010",
+        "risk_name": "Shadow IT",
+        "category": "Governance",
+        "impact": 2,
+        "likelihood": 2,
+        "residual_risk": 4,
+        "status": "\u2705 Stable",
+        "associated_control": "Cloud_Discovery",
+        "control_status": "Compliant"
+    },
+    {
+        "risk_id": "RSK-011",
+        "risk_name": "Ransomware",
+        "category": "Malware",
+        "impact": 5,
+        "likelihood": 2,
+        "residual_risk": 10,
+        "status": "\u2705 Stable",
+        "associated_control": "Endpoint_Protection",
+        "control_status": "Compliant"
+    },
+    {
+        "risk_id": "RSK-012",
+        "risk_name": "Regulatory Non-Compliance",
+        "category": "Legal",
+        "impact": 5,
+        "likelihood": 2,
+        "residual_risk": 10,
+        "status": "Stable",
+        "associated_control": "Audit_Logs"
+    }
+]

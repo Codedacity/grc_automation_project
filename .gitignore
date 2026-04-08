@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+outputs/*.pdf
+outputs/*.png
+data/risk_history.json
